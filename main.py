@@ -15,7 +15,9 @@ How the line is built, in three beats:
 
 The generator assembles every combination of its scene setters, swarm
 sizes, actions and twists into candidate lines, scores each one against
-a small rubric, and keeps the best. There is no randomness and no clock
+a small rubric, and keeps the best. The thesis behind the winning line:
+when every agent front-runs the same trade, the fee collector is the
+only party guaranteed to profit. There is no randomness and no clock
 or network input anywhere, so two runs always write the same file.
 """
 
