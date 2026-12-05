@@ -112,8 +112,6 @@ def validate(line):
     text = line.strip()
     if not MIN_LENGTH <= len(text) <= MAX_LENGTH:
         raise ValueError("line is %d characters, gate allows 1-280" % len(text))
-    if not text:
-        raise ValueError("line is only whitespace")
     if text.count(".") != 1 or not text.endswith("."):
         raise ValueError("line must be exactly one sentence")
     if "bitcoin" not in text.lower() or "agent" not in text.lower():
